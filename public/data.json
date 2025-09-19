@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Vintage Leica M3 Camera",
+    "bid": 72850,
+    "time": "2 Days left",
+    "img": "public/assets/Bid1-min.png" 
+  },
+  {
+    "id": 2,
+    "name": "1965 Gibson SG Standard Electric Guitar",
+    "bid": 280,
+    "time": "2 Days left",
+    "img": "public/assets/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "name": "Original Apple Macintosh 128K (1984)",
+    "bid": 850,
+    "time": "2 Days left",
+    "img": "public/assets/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "name": "Rolex Submariner 16610",
+    "bid": 2850,
+    "time": "2 Days left",
+    "img": "public/assets/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "name": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+    "bid": 285,
+    "time": "2 Days left",
+    "img": "public/assets/Bid5-min.png"
+  },
+  {
+    "id": 6,
+    "name": "Mid-Century Modern Eames Lounge Chair",
+    "bid": 250,
+    "time": "2 Days left",
+    "img": "public/assets/Bid6-min.png"
+  },
+  {
+    "id": 7,
+    "name": "Banksy Original Screen Print",
+    "bid": 285,
+    "time": "2 Days left",
+    "img": "public/assets/Bid7-min.png"
+  }
+]
